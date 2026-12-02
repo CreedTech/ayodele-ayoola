@@ -70,6 +70,24 @@ export const experience: Experience[] = [
     domain: 'scansanproperties.com',
   },
   {
+    role: 'Forward Deployed Engineer',
+    company: 'Omnus AI Lab',
+    location: 'Remote, UK (contract)',
+    start: '2026-09',
+    stack: ['React', 'Next.js', 'TypeScript', 'Node.js'],
+    desc:
+      'Builds and ships production web platforms, internal tools and AI-assisted workflows for client teams, owning delivery from requirements through release and handover.',
+    highlights: [
+      'Build and ship production web platforms for client teams, owning delivery from requirements through release and handover.',
+      'Build internal tools that replace manual workflows with reliable, maintainable interfaces.',
+      'Design and ship AI-assisted workflows that fit into the existing processes of client teams.',
+    ],
+    logo: 'OA',
+    logoUrl: '',
+    logoColor: '#1a2a3a',
+    domain: '',
+  },
+  {
     role: 'Software Development Lead',
     company: 'RentSpace Technologies',
     location: 'Remote, Nigeria',

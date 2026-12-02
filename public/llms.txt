@@ -29,16 +29,19 @@ Ayodele Ayoola is a Software Engineer based in London, UK, with 4 years of profe
 1. Senior Frontend Engineer - ScanSan Properties, London (Jun 2025 - Present)
    Property intelligence across valuations, planning, investment analysis and tokenisation. Atlas 2D/3D maps, Chrome and Firefox Property Assistant, 20+ legacy tables replaced with a shared TanStack DataTable, CI checks cut from 7-15 minutes to under 2 (code-to-release 40-50% faster), public pages that grew from 50 to 1,300 viewers. Reduced new-feature development time 25% through reusable UI architecture.
 
-2. Software Development Lead - RentSpace Technologies, Remote, Nigeria (Nov 2023 - May 2025)
+2. Forward Deployed Engineer - Omnus AI Lab, Remote, UK (contract) (Sep 2026 - Present)
+   Builds and ships production web platforms, internal tools and AI-assisted workflows for client teams, owning delivery from requirements through release and handover.
+
+3. Software Development Lead - RentSpace Technologies, Remote, Nigeria (Nov 2023 - May 2025)
    Rebuilt the platform across web, backend and mobile in under a month. Savings and lending app with 5,000+ MAU and a 4.8 App Store rating. Led code review, mentoring and delivery. 40% faster transactions, 30% better checkout success, 35% less KYC drop-off, 45% faster feature builds. Interviewed and onboarded seven engineers and designers.
 
-3. Software Developer - Dowell Research UK, Remote (contract) (Aug 2023 - Sep 2024)
+4. Software Developer - Dowell Research UK, Remote (contract) (Aug 2023 - Sep 2024)
    Multi-user UX research platform for 500+ enterprise clients, with Stripe and PayPal. 31 public pull requests to Dowell Scale Function.
 
-4. Full Stack Engineer - Vanguard Media Limited, Nigeria (Dec 2022 - Aug 2023)
+5. Full Stack Engineer - Vanguard Media Limited, Nigeria (Dec 2022 - Aug 2023)
    Web and mobile features for Vanguard News (5M+ monthly active users). 35% lower API load; mobile ad revenue rose 120% during this work.
 
-5. Frontend Mobile Developer - Fudap Co, Remote (contract) (Nov 2022 - Apr 2023)
+6. Frontend Mobile Developer - Fudap Co, Remote (contract) (Nov 2022 - Apr 2023)
    React Native food ordering and delivery flows. 60% faster startup, 25% more repeat orders.
 
 ## Projects
