@@ -30,7 +30,12 @@ Ayodele Ayoola is a Software Engineer based in London, UK, with 4 years of profe
    Property intelligence across valuations, planning, investment analysis and tokenisation. Atlas 2D/3D maps, Chrome and Firefox Property Assistant, 20+ legacy tables replaced with a shared TanStack DataTable, CI checks cut from 7-15 minutes to under 2 (code-to-release 40-50% faster), public pages that grew from 50 to 1,300 viewers. Reduced new-feature development time 25% through reusable UI architecture.
 
 2. Forward Deployed Engineer - Omnus AI Lab, Remote, UK (contract) (Sep 2026 - Present)
-   Builds and ships production web platforms, internal tools and AI-assisted workflows for client teams, owning delivery from requirements through release and handover.
+   Embedded directly with client teams to architect, build, and ship production AI-powered web applications and internal platforms end to end under NDA. Owns technical discovery through production release across full-stack TypeScript services, multi-agent and LLM workflows, accessible design systems, and automated CI/QA pipelines.
+   Stack: Next.js, React, TypeScript, Node.js, AI Agents, LLM Workflows, Storybook, axe-core.
+   - Architected and shipped full-stack client applications and content platforms end to end in Next.js, React, TypeScript, and Node.js, turning ambiguous requirements into production releases on tight delivery cycles.
+   - Designed and integrated production LLM and AI-agent workflows, structured evaluation checks, and automated operational tooling into live client products.
+   - Built reusable, accessible component libraries with Storybook and axe-core verification, enforcing strict performance, render-safety, and UI quality standards across engagements.
+   - Owned deployment pipelines, observability, and direct technical communication with client stakeholders to unblock architecture decisions and ship reliable releases under NDA.
 
 3. Software Development Lead - RentSpace Technologies, Remote, Nigeria (Nov 2023 - May 2025)
    Rebuilt the platform across web, backend and mobile in under a month. Savings and lending app with 5,000+ MAU and a 4.8 App Store rating. Led code review, mentoring and delivery. 40% faster transactions, 30% better checkout success, 35% less KYC drop-off, 45% faster feature builds. Interviewed and onboarded seven engineers and designers.
