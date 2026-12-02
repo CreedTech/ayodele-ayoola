@@ -44,7 +44,7 @@ Ayodele Ayoola is a Software Engineer based in London, UK, with 4 years of profe
 - Meh Tracker: open-source job platform with Next.js and Supabase. https://github.com/git-meh/meh-tracker
 - ReqParser: TypeScript CLI that converts fetch and cURL requests. https://github.com/CreedTech/reqparser
 - RivalRing: led frontend and mobile contributors in a 36-person open-source community.
-- Client work: AwaAgent, SwiftVista, Dammy's Kitchen, SafetyBox Redesign, DBlackRose, PalmeFoods, Oke Jacobs, CESPORA, Nowon Security.
+- Client work: AwaAgent, SwiftVista, Dammy's Kitchen, DBlackRose, PalmeFoods, Oke Jacobs, CESPORA, Nowon Security.
 
 ## Open Source
 - Zummit Africa Zapi-FE: 32 authored pull requests, 24 merged. Earlier frontend work on the Zummit platform reduced load time 68% through lazy loading and code splitting.
