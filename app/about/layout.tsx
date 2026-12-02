@@ -63,6 +63,7 @@ const aboutGraph = {
         '@type': 'Person',
         '@id': `${SITE_URL}/#person`,
         name: personal.name,
+        alternateName: ['Ayoola Ayodele', 'CreedTech'],
         jobTitle: 'Senior Frontend Engineer',
         description: `${personal.title} with ${yearsLabel} of experience. ${degree.grade}, ${degree.degree}, ${degree.school}. Currently ${experience[0].role} at ${experience[0].company}, London.`,
         workLocation: { '@type': 'Place', name: personal.location },

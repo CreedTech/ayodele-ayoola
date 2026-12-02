@@ -2,13 +2,14 @@
 
 ## Identity
 - Full name: Ayodele Ayoola
+- Also known as: Ayoola Ayodele, CreedTech
 - Role: Software Engineer
 - Location: London, United Kingdom
 - Email: ayodeleayoolaoke4@gmail.com
 - Website: https://ayodeleayoola.com
 - CV: https://ayodeleayoola.com/cv
 - LinkedIn: https://linkedin.com/in/ayodele-ayoola
-- GitHub: https://github.com/creedtech
+- GitHub: CreedTech (https://github.com/CreedTech)
 
 ## Summary
 Ayodele Ayoola is a Software Engineer based in London, UK, with 4 years of professional experience since November 2022. He works across frontend, backend and cross-platform mobile with React, Next.js, TypeScript, Node.js, Fastify, Flutter and React Native, and has built payment and authentication systems, real-time workflows, geospatial visualisation, LLM-powered features and AI agents. He holds a BSc (Hons) in IT & Business Information Systems with First-Class Honours from Middlesex University London (2025).

@@ -14,7 +14,7 @@ interface ShortcutGroup {
 }
 
 const GO: Record<string, string> = { h: "/", a: "/about", p: "/projects", s: "/stack", v: "/cv", c: "/contact" };
-const OPEN: Record<string, string> = { g: "https://github.com/creedtech", l: "https://linkedin.com/in/ayodele-ayoola" };
+const OPEN: Record<string, string> = { g: "https://github.com/CreedTech", l: "https://linkedin.com/in/ayodele-ayoola" };
 
 const shortcuts = (mod: string): ShortcutGroup[] => [
   {

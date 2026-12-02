@@ -60,6 +60,7 @@ const contactGraph = {
         '@type': 'Person',
         '@id': `${SITE_URL}/#person`,
         name: 'Ayodele Ayoola',
+        alternateName: ['Ayoola Ayodele', 'CreedTech'],
         email: 'ayodeleayoolaoke4@gmail.com',
         telephone: '+447551113208',
         jobTitle: 'Senior Frontend Engineer',

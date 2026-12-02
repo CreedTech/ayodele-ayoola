@@ -17,7 +17,7 @@ export const personal = {
   phone: '+447551113208',
   phoneDisplay: '+44 7551 113208',
   linkedin: 'linkedin.com/in/ayodele-ayoola',
-  github: 'github.com/creedtech',
+  github: 'github.com/CreedTech',
   twitterHandle: '@lazy_programma',
   summary:
     'Software engineer with First-Class Honours, combining frontend, backend and cross-platform mobile development with hands-on architecture and technical leadership. Delivers accessible interfaces, APIs and data-intensive products using React, Next.js, TypeScript, Node.js, Fastify, Flutter and React Native. Experience includes payment and authentication systems, real-time workflows, geospatial visualisation, LLM-powered features and AI agents. Takes ownership from requirements and database design through automated testing, cloud deployment and observability. Leads code reviews, mentors engineers and contributes merged open-source fixes.',
@@ -580,7 +580,7 @@ export const stackCategories = [
 export const allSkills = stackCategories.flatMap((c) => c.skills);
 
 export const socials = [
-  { label: 'GitHub', href: 'https://github.com/creedtech', icon: 'github' },
+  { label: 'GitHub', href: 'https://github.com/CreedTech', icon: 'github' },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/ayodele-ayoola', icon: 'linkedin' },
   { label: 'Twitter / X', href: 'https://twitter.com/lazy_programma', icon: 'twitter' },
 ];

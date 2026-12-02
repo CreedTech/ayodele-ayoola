@@ -32,6 +32,7 @@ const graphSchema = {
       name: 'Ayodele Ayoola',
       givenName: 'Ayodele',
       familyName: 'Ayoola',
+      alternateName: ['Ayoola Ayodele', 'CreedTech'],
       url: SITE_URL,
       image: {
         '@type': 'ImageObject',
@@ -114,7 +115,7 @@ const graphSchema = {
       mainEntityOfPage: `${SITE_URL}/about`,
       sameAs: [
         'https://linkedin.com/in/ayodele-ayoola',
-        'https://github.com/creedtech',
+        'https://github.com/CreedTech',
         'https://twitter.com/lazy_programma',
         'https://ayodeleayoola.com',
       ],
