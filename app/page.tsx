@@ -118,6 +118,9 @@ const graphSchema = {
         'https://github.com/CreedTech',
         'https://twitter.com/lazy_programma',
         'https://ayodeleayoola.com',
+        'https://www.instagram.com/techwithlazy/',
+        'https://www.youtube.com/@techwithlazy_yt',
+        'https://www.tiktok.com/@techwithlazy',
       ],
     },
     {

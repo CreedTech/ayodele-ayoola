@@ -530,20 +530,22 @@ export const projects = projectList.map((p, i) => ({
 }));
 
 export const openSource: { name: string; href: string; desc: string; stars?: string }[] = [
-  { name: 'Remotion', stars: '65k+', href: 'https://github.com/remotion-dev/remotion/pull/11584', desc: 'Studio fix for folder labels and typeahead in the New Composition dialog.' },
+  { name: 'Remotion', stars: '65k+', href: 'https://github.com/remotion-dev/remotion/pull/11584', desc: '2 merged pull requests: #11584 Studio fix for folder labels and typeahead in the New Composition dialog, and #12025 warning when global Claude skills shadow project Remotion skills.' },
   { name: 'FCaptcha', href: 'https://github.com/WebDecoy/FCaptcha/pull/131', desc: 'Runnable Next.js App Router form and token-verification example, with replay and wrong-host regression tests.' },
-  { name: 'sysknife', href: 'https://github.com/lacs-project/sysknife/pull/610', desc: 'Setup fix preserving hand-edited approval guards on reruns, with a regression test that failed before the change.' },
+  { name: 'sysknife', href: 'https://github.com/lacs-project/sysknife/pull/610', desc: '4 merged pull requests: #610 setup fix preserving hand-edited approval guards on reruns, #749 non-EEXIST guard error tests, #772 probing daemon sockets without netcat, and #894 replacing running binaries via temp rename.' },
   { name: 'freeCodeCamp', stars: '457k+', href: 'https://github.com/freeCodeCamp/freeCodeCamp/pull/70716', desc: 'Two curriculum fixes covering JavaScript ledger serialization helpers and Python workshop recall.' },
   { name: 'OpsiMate', href: 'https://github.com/OpsiMate/OpsiMate/pull/1186', desc: 'Shared action-matcher type fix that accepts existing action-name criteria without changing runtime behaviour.' },
   { name: 'DevImpact', href: 'https://github.com/O2sa/DevImpact/pull/244', desc: "Accessible labels for icon-only comparison controls using the product's existing translations." },
-  { name: 'Tabularis', href: 'https://github.com/TabularisDB/tabularis/pull/1077', desc: 'Database-explorer feature to copy plain, quoted and schema-qualified table or view names.' },
+  { name: 'Tabularis', href: 'https://github.com/TabularisDB/tabularis/pull/1077', desc: '2 merged pull requests: #1077 database-explorer feature to copy plain, quoted and schema-qualified table or view names, and #1374 pointer focus and index copy fix.' },
   { name: 'django CMS', href: 'https://github.com/django-cms/djangocms-admin-style/pull/560', desc: 'Admin-style fix keeping autocomplete search fields inline in multiple-select forms.' },
   { name: 'Sidequest', href: 'https://github.com/sidequestjs/sidequest/pull/229', desc: 'Configurable dashboard polling, including a setting to disable automatic refresh.' },
   { name: 'HeyGen Hyperframes', href: 'https://github.com/heygen-com/hyperframes/pull/5563', desc: 'Audio-mixing fix that pads the combined output once instead of every clip.' },
   { name: 'Open Glassbeetle', href: 'https://github.com/Open-Glassbeetle/glassbeetle/pull/155', desc: 'Documentation index linking eight guides, including the semantic-memory proposal.' },
   { name: 'Avenx', href: 'https://github.com/Avenx-JS/avenx-js/pull/1492', desc: 'Dynamic-components guide with a tested switcher example and current rendering limitations.' },
+  { name: 'Women Coding Community (wcc-backend)', href: 'https://github.com/Women-Coding-Community/wcc-backend/pull/819', desc: 'Added scheduling link support to the mentor profile editor.' },
+  { name: 'Women Coding Community (wcc-frontend)', href: 'https://github.com/Women-Coding-Community/wcc-frontend/pull/326', desc: 'Guarded optional mentor profile fields against runtime errors.' },
   { name: 'Zummit Africa, Zapi-FE', href: 'https://github.com/Zummit-Africa-Inc/Zapi-FE/pulls?q=is:pr+is:merged+author:CreedTech', desc: '32 authored pull requests, 24 merged, across API tooling, dashboards, notifications, authentication and responsive marketplace work.' },
-  { name: 'Independent upstream work', href: '', desc: '13 merged pull requests across 12 repositories, including product code, regression tests, accessibility and documentation.' },
+  { name: 'Independent upstream work', href: '', desc: '20 independent open-source pull requests merged across 15 repositories (736 total merged pull requests across GitHub).' },
 ];
 
 export const stackCategories = [

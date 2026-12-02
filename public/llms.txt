@@ -10,6 +10,9 @@
 - CV: https://ayodeleayoola.com/cv
 - LinkedIn: https://linkedin.com/in/ayodele-ayoola
 - GitHub: CreedTech (https://github.com/CreedTech)
+- Instagram: TechWithLazy (https://www.instagram.com/techwithlazy/)
+- YouTube: TechWithLazy (https://www.youtube.com/@techwithlazy_yt)
+- TikTok: TechWithLazy (https://www.tiktok.com/@techwithlazy)
 
 ## Summary
 Ayodele Ayoola is a Software Engineer based in London, UK, with 4 years of professional experience since November 2022. He works across frontend, backend and cross-platform mobile with React, Next.js, TypeScript, Node.js, Fastify, Flutter and React Native, and has built payment and authentication systems, real-time workflows, geospatial visualisation, LLM-powered features and AI agents. He holds a BSc (Hons) in IT & Business Information Systems with First-Class Honours from Middlesex University London (2025).
@@ -49,7 +52,7 @@ Ayodele Ayoola is a Software Engineer based in London, UK, with 4 years of profe
 
 ## Open Source
 - Zummit Africa Zapi-FE: 32 authored pull requests, 24 merged. Earlier frontend work on the Zummit platform reduced load time 68% through lazy loading and code splitting.
-- 13 merged pull requests across 12 repositories, including Remotion, freeCodeCamp, django CMS, FCaptcha, sysknife, OpsiMate, DevImpact, Tabularis, Sidequest, HeyGen Hyperframes, Open Glassbeetle and Avenx.
+- 20 independent open-source pull requests merged across 15 repositories (736 total merged pull requests across GitHub), including Remotion, freeCodeCamp, django CMS, FCaptcha, sysknife, OpsiMate, DevImpact, Tabularis, Sidequest, HeyGen Hyperframes, Open Glassbeetle, Avenx, Women Coding Community (wcc-backend) and Women Coding Community (wcc-frontend).
 
 ## Education
 - BSc (Hons) IT & Business Information Systems, First-Class Honours - Middlesex University London, 2025
