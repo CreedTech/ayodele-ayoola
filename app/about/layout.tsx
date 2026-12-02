@@ -14,8 +14,8 @@ const [degree] = education;
 const companies = experience.map((e) => e.company).join(', ');
 
 export const metadata: Metadata = {
-  title: `About - ${personal.name} | ${personal.title} London`,
-  description: `${personal.name}, ${personal.title} in London. ${degree.grade} from ${degree.school}, ${yearsLabel} building production software at ${companies}.`,
+  title: { absolute: 'Ayodele Ayoola | Senior Frontend Engineer, London' },
+  description: `Ayodele Ayoola, Senior Frontend Engineer, London. ${degree.grade} from ${degree.school}, ${yearsLabel} building production software at ${companies}.`,
   alternates: { canonical: `${SITE_URL}/about` },
   openGraph: {
     title: `About ${personal.name} - ${personal.title}`,
@@ -63,7 +63,7 @@ const aboutGraph = {
         '@type': 'Person',
         '@id': `${SITE_URL}/#person`,
         name: personal.name,
-        jobTitle: personal.title,
+        jobTitle: 'Senior Frontend Engineer',
         description: `${personal.title} with ${yearsLabel} of experience. ${degree.grade}, ${degree.degree}, ${degree.school}. Currently ${experience[0].role} at ${experience[0].company}, London.`,
         workLocation: { '@type': 'Place', name: personal.location },
         hasOccupation: {

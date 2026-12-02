@@ -62,7 +62,7 @@ const contactGraph = {
         name: 'Ayodele Ayoola',
         email: 'ayodeleayoolaoke4@gmail.com',
         telephone: '+447551113208',
-        jobTitle: 'Software Engineer',
+        jobTitle: 'Senior Frontend Engineer',
         url: SITE_URL,
         contactPoint: {
           '@type': 'ContactPoint',

@@ -39,7 +39,7 @@ const graphSchema = {
         width: 1200,
         height: 630,
       },
-      jobTitle: personal.title,
+      jobTitle: 'Senior Frontend Engineer',
       description: personDescription,
       email: personal.email,
       telephone: personal.phone,
